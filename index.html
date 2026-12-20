@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeknoAI Offline - Assistant Intelligent</title>
+    <!-- Importation d'une police moderne et propre -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barre de navigation / En-tête -->
+    <header class="navbar">
+        <div class="logo">TeknoAI Offline</div>
+        <div class="nav-buttons">
+            <button id="new-chat-btn" title="Nouvelle conversation">
+                <span class="icon">✨</span> Nouvelle Conversation
+            </button>
+            <button id="clear-chat-btn" title="Effacer l'historique">
+                <span class="icon">🗑️</span> Effacer
+            </button>
+        </div>
+    </header>
+
+    <!-- Zone de chat principale -->
+    <main id="chat-container" class="chat-container">
+        <div id="chat-history" class="chat-messages"></div>
+    </main>
+
+    <!-- Zone d'input (Input area) -->
+    <footer class="input-area-wrapper">
+        <form id="chat-form" class="input-area">
+            <div class="input-box-container">
+                <input type="text" id="user-input" placeholder="Posez votre question..." autocomplete="off">
+                <button type="submit" id="send-btn" title="Envoyer">
+                    <span class="icon">➤</span>
+                </button>
+            </div>
+        </form>
+    </footer>
+
+    <!-- Scripts JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
